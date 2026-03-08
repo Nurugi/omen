@@ -1,0 +1,95 @@
+/* Genel Ayarlar */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff; 
+    scroll-behavior: smooth; 
+}
+
+/* Omen Arka Planı ve Gri Ton */
+.background-omen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #4a4a4a; 
+    background-image: url('Omen_Artwork_Full.webp'); 
+    background-size: contain; 
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+    filter: brightness(0.4); /* Resim çok parlaksa yazılar okunmaz, biraz daha kıstık */
+}
+
+/* Ana Taşıyıcı Kutu */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3em;
+    color: #a472ff; 
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.9);
+}
+
+.subtitle {
+    font-size: 1.2em;
+    font-style: italic;
+    margin-bottom: 40px;
+    color: #ffffff; 
+}
+
+/* Menü Butonları */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.btn {
+    text-decoration: none;
+    background: rgba(81, 33, 145, 0.8);
+    color: #ffffff;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 1px solid #a472ff;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(164, 114, 255, 0.3);
+}
+
+.btn:hover {
+    background: #a472ff;
+    box-shadow: 0 0 20px rgba(164, 114, 255, 0.8);
+    transform: translateY(-3px);
+}
+
+/* İçerik Bölümleri */
+.content-section {
+    background: rgba(0, 0, 0, 0.85); /* Arka planı biraz daha siyah yaptık ki beyaz yazı parlasın */
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #a472ff;
+    text-align: left;
+}
+
+.content-section h2 {
+    color: #a472ff;
+    margin-top: 0;
+}
+
+/* Yazıların netliği için eklenen yeni kısım */
+.content-section p {
+    color: #ffffff; /* Tam beyaz */
+    font-size: 1.1em; /* Yazıyı biraz büyüttük */
+    line-height: 1.6; /* Satır aralıklarını açtık */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 1); /* Yazının arkasına siyah gölge ekledik */
+}
